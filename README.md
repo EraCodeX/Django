@@ -14,9 +14,9 @@ A modern Django project with **Tailwind CSS**, featuring user authentication, pr
 
 ## Installation
 
-git clone [https://github.com/EraCodeX/Django.git](https://github.com/EraCodeX/Django.git
+git clone [https://github.com/EraCodeX/Django.git](https://github.com/EraCodeX/django-social-platform.git
 )
-- cd Django
+- cd django-social-platform
 - python -m venv venv
 - venv\Scripts\activate   
 - pip install -r requirements.txt
