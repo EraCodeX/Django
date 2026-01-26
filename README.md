@@ -73,7 +73,6 @@ npx tailwindcss -i ./styles/styles.css -o ../til/static/css/main.css --watch
 <h2>👩‍💻 Author</h2>
 <p>
   <b>Era Hidaj</b><br/>
-  Frontend Engineer / Web Developer<br/>
   GitHub: <a href="https://github.com/EraCodeX">https://github.com/EraCodeX</a>
 </p>
 
@@ -87,7 +86,7 @@ npx tailwindcss -i ./styles/styles.css -o ../til/static/css/main.css --watch
   <li>Recruiter-friendly documentation</li>
 </ul>
 
-<h2>📌 Next Steps (optional)</h2>
+<h2>📌 Next Steps </h2>
 <ul>
   <li>Add comments &amp; likes</li>
   <li>Add notifications</li>
